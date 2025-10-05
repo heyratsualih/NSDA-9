@@ -1,0 +1,22 @@
+.Flex-container{
+  display: flex;
+  justify-content: space-around;
+  background: lightblue;
+  padding: 15px;
+  align-items: center;
+  gap: 10px;
+}
+#task{
+  background-color: lightyellow;
+  color: red;
+  padding: 20px;
+  margin: 30px;
+}
+
+/*Media Queries*/
+@Media (max-width :650px){
+  body{background: silver;)}
+  .flex-container{flex-direction: column;}
+}
+  
+  
